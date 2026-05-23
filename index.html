@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آموزش خشم پادشاهان</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: linear-gradient(135deg, #f6f7fb, #e9edf5);
+      color: #222;
+      line-height: 2;
+    }
+
+    .container {
+      max-width: 950px;
+      margin: 40px auto;
+      padding: 28px;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.2rem;
+      color: #1f3c88;
+      margin: 0 0 14px 0;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.8rem;
+      color: #d60000;
+      margin: 0 0 28px 0;
+      font-weight: 800;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+      color: #2c4a7a;
+      margin-top: 30px;
+      border-right: 5px solid #1f3c88;
+      padding-right: 12px;
+    }
+
+    p {
+      font-size: 1.08rem;
+      color: #333;
+      margin: 12px 0;
+    }
+
+    .box {
+      background: #f4f8ff;
+      border: 1px solid #dbe5ff;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 18px 0;
+    }
+
+    .important {
+      background: #fff4f4;
+      border: 1px solid #ffcccc;
+      color: #8a0000;
+      font-weight: bold;
+      padding: 14px 18px;
+      border-radius: 12px;
+    }
+
+    .footer-note {
+      margin-top: 30px;
+      text-align: center;
+      color: #666;
+      font-size: 0.95rem;
+    }
+
+    .images {
+      display: flex;
+      gap: 18px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .images img {
+      width: 100%;
+      max-width: 420px;
+      border-radius: 14px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+      object-fit: cover;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 18px;
+        padding: 20px;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      h2 {
+        font-size: 2.2rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-container" style="position: fixed; top: 0; left: 0; width: 100%; height: 5px; background: #eee; z-index: 9999;">
+    <div id="progress-bar" style="height: 100%; width: 0%; background: #4caf50;"></div>
+  </div>
+
+  <div class="container">
+    <h1>آموزش خشم پادشاهان</h1>
+    <h2>عریا تبره</h2>
+
+    <h3>مقدمه</h3>
+    <div class="box">
+      <p>سلام من استاد سعد اوتیسمی هستم.</p>
+      <p>مرسی از اینکه برای یاد گرفتن بازی من رو انتخاب کردید.</p>
+    </div>
+
+    <div class="box">
+      <p>دوستانی که در وبینار شرکت نکردند حتما دو عکس قرار گرفته در پایین صفحه رو خوب مطالعه کنند
+      و در دفتر بنویسند و برای من ارسال کنند.</p>
+    </div>
+
+    <h3>جلسه را آغاز می‌کنیم</h3>
+    <div class="box">
+      <p>این جلسه می‌خواهیم راجب تشکیلات صحبت کنیم. همون‌طور که می‌دونید وقتی به کسی حمله می‌کنیم
+      یا کسی بهمون حمله می‌کنه اول نیرو های زوج کشته میشن یعنی اول نیرو ۲ و ۴ و ۶ و ۸ و ۱۰
+      و بعد نیرو های فرد.</p>
+      <p>از این الگو بازی اگر گفتی چی نتیجه میگیریم.</p>
+      <div class="important">نتیجه این الگو بازی این هست که نیرو ۱ از نیرو ۱۰ قوی تره چون نیرو ۱۰ زودتر میمیره.</div>
+      <p>اینو حتما وارد جزوه تون بکنید.</p>
+      <p>تا جلسه های بعدی خدانگهدار.</p>
+    </div>
+
+    <h3>عکس‌ها</h3>
+    <div class="images">
+      <img src="image1.jpg" alt="عکس اول">
+      <img src="image2.jpg" alt="عکس دوم">
+    </div>
+
+    <div class="footer-note">
+      © آموزش خشم پادشاهان
+    </div>
+  </div>
+
+  <a href="bio.html" target="_blank" style="position: fixed; bottom: 20px; right: 20px; padding: 15px 25px; background: #333; color: #fff; text-decoration: none; border-radius: 5px;">
+    بیوگرافی استاد سعد اوتیسمی
+  </a>
+
+  <script>
+  window.onscroll = function() {
+    var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+    var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    var scrolled = (winScroll / height) * 100;
+    document.getElementById("progress-bar").style.width = scrolled + "%";
+  };
+  </script>
+</body>
+</html>
